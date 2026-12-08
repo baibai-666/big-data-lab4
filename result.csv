@@ -1,0 +1,14 @@
+itemset,count
+beer,11013
+bread,13818
+diaper,11099
+eggs,13817
+milk,13829
+oil,8740
+rice,8715
+beer diaper,9258
+bread eggs,12169
+bread milk,12177
+eggs milk,12168
+oil rice,6725
+bread eggs milk,12068
